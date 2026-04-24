@@ -1,0 +1,5 @@
+# Add using: crontab -e
+# Starts at 9:00 AM IST and stops at 3:30 PM IST, Monday-Friday.
+
+0 9 * * 1-5 /usr/bin/pkill -f main.py; /usr/bin/screen -dmS trading /root/algo/start_algo.sh
+30 15 * * 1-5 /usr/bin/pkill -f main.py
