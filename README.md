@@ -48,6 +48,24 @@ Google Sheets | Logs | Research Outputs
 - Monitoring live trades via Google Sheets dashboards  
 - Experimenting with quantitative and rule-based trading models
 
+
+
+## 📊 Strategy Performance (Backtest)
+
+- Total Trades: 800+  
+- Win Rate: ~55–60%  
+- Strategy Type: Options Selling (Premium Decay)  
+- Holding Period: Intraday / Short Duration  
+
+### Key Observations
+
+- Majority of profits come from **time decay (theta)**  
+- Losses are controlled using **strict stop-loss rules**  
+- Strategy avoids trading during **high volatility spikes**  
+- Consistent edge achieved through **probability-based entries**
+
+> Note: Performance is based on historical backtesting and may vary in live market conditions.
+
 ## Disclaimer
 
 This project is intended for educational and research purposes only.  
