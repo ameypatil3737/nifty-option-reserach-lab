@@ -13,23 +13,34 @@ A production-style quantitative trading research project for systematic NIFTY op
 ## Architecture
 
 ```text
-Historical / Live Market Data
-        ↓
-Feature Engineering
-EMA | ATR | Price Gaps | Volatility | Spike Filters
-        ↓
-Signal Engine
-PE / CE Entry Logic
-        ↓
-Risk Manager
-Max Trade Loss | Daily Loss Cap | Position Limit
-        ↓
-Execution Layer
-Paper / Live Trading via Broker API
-        ↓
-Monitoring
-Google Sheets | Logs | Research Outputs
-
+                ┌──────────────────────┐
+                │  Market Data (Live / Historical) │
+                └────────────┬─────────┘
+                             ↓
+                ┌──────────────────────┐
+                │ Feature Engineering  │
+                │ EMA | ATR | Gaps     │
+                └────────────┬─────────┘
+                             ↓
+                ┌──────────────────────┐
+                │   Signal Engine      │
+                │ CE / PE Logic        │
+                └────────────┬─────────┘
+                             ↓
+                ┌──────────────────────┐
+                │   Risk Manager       │
+                │ SL | Daily Cap       │
+                └────────────┬─────────┘
+                             ↓
+                ┌──────────────────────┐
+                │ Execution Layer      │
+                │ Zerodha API / Paper  │
+                └────────────┬─────────┘
+                             ↓
+                ┌──────────────────────┐
+                │ Monitoring & Logs    │
+                │ Google Sheets / Logs │
+                └──────────────────────┘
 ## Tech Stack
 
 - Python
