@@ -65,6 +65,90 @@ Google Sheets | Logs | Research Outputs
 - Consistent edge achieved through **probability-based entries**
 
 > Note: Performance is based on historical backtesting and may vary in live market conditions.
+## 🧠 Strategy Logic
+
+The strategy is designed around identifying **high-probability premium selling opportunities** using structured signals and risk filters.
+
+### 1. Entry Logic
+
+- Trades are triggered when price moves significantly away from a reference level  
+- Separate logic for:
+  - PE (Put Selling)
+  - CE (Call Selling)
+
+Example:
+- Market moves UP → Sell PUT (mean reversion expected)
+- Market moves DOWN → Sell CALL  
+
+---
+
+### 2. Trend Filter (EMA)
+
+- Uses Exponential Moving Averages (EMA)
+- Helps determine overall market direction  
+
+Rules:
+- EMA Fast > EMA Slow → Bullish bias  
+- EMA Fast < EMA Slow → Bearish bias  
+
+---
+
+### 3. Volatility Filter (ATR)
+
+- Uses Average True Range (ATR)
+- Avoids trades during high volatility  
+
+Why:
+- High volatility = unpredictable moves  
+- Low volatility = better premium decay  
+
+---
+
+### 4. Spike Protection
+
+- Detects sudden large moves in price  
+- Avoids entering trades during spikes  
+
+Purpose:
+- Prevents entering just before sharp reversals  
+
+---
+
+### 5. Risk Management
+
+- Max Loss per Trade (e.g., ₹2000)  
+- Daily Loss Limit (e.g., ₹4000)  
+- Max Open Positions control  
+
+---
+
+### 6. Exit Logic
+
+- Target: Premium decay (e.g., 70% decay)  
+- Stop Loss: Premium increase (e.g., 50%)  
+
+---
+
+### 7. Monitoring
+
+- All trades logged to Google Sheets  
+- Real-time tracking of:
+  - Open positions  
+  - Closed PnL  
+  - Strategy signals  
+
+---
+
+### Summary
+
+This is a **rule-based quantitative system** combining:
+
+- Price action  
+- Trend detection  
+- Volatility control  
+- Risk management  
+
+to generate consistent trading signals.
 
 ## Disclaimer
 
