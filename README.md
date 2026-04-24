@@ -29,3 +29,29 @@ Paper / Live Trading via Broker API
         ↓
 Monitoring
 Google Sheets | Logs | Research Outputs
+
+## Tech Stack
+
+- Python
+- Pandas / NumPy
+- Jupyter Notebook
+- Zerodha Kite API
+- Google Sheets API
+- Shell Scripts
+- VPS (DigitalOcean)
+
+## Use Cases
+
+- Backtesting NIFTY options strategies using historical data  
+- Running structured paper trading workflows  
+- Building automated trading systems with risk controls  
+- Monitoring live trades via Google Sheets dashboards  
+- Experimenting with quantitative and rule-based trading models
+
+## Disclaimer
+
+This project is intended for educational and research purposes only.  
+It does not constitute financial advice or a recommendation to trade.  
+
+Trading in derivatives, especially options, involves significant risk, including the potential loss of capital.  
+Use this system at your own discretion and responsibility.
